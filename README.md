@@ -24,8 +24,8 @@ sudo apt install nodejs npm tracker
 
 ### 2. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/ubuntusearch.git
-cd ubuntusearch
+git clone https://github.com/kamranbhutto/Ubuntu-Spotlight.git
+cd Ubuntu-Spotlight
 ```
 
 ### 3. Install Dependencies
